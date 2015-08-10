@@ -1,0 +1,1 @@
+To test multiple clients it's worth setting up a forwarder in GMAIL which will send the test on to other services (Yahoo, local outlook account etc)
